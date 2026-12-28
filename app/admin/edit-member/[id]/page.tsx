@@ -54,6 +54,14 @@ export default function EditMemberPage() {
     "Chief Creative And Innovation Officer",
     "Creative And Innovation Officer",
     "Executive Curator",
+    "Quality & Operations Intern",
+    "Technology Intern",
+    "Community Intern",
+    "Branding & Marketing Intern",
+    "Finance Intern",
+    "Creative & Innovation Intern",
+    "Women Entrepreneurship Intern",
+    "IPR & Research Intern",
     "Member",
   ];
 

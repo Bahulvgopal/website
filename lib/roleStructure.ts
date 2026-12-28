@@ -81,6 +81,19 @@ export const roleStructure = [
       roles: ["Executive Curator"],
     },
     {
+      heading: "Interns",
+      roles: [
+        "Quality & Operations Intern",
+        "Technology Intern",
+        "Community Intern",
+        "Branding & Marketing Intern",
+        "Finance Intern",
+        "Creative & Innovation Intern",
+        "Women Entrepreneurship Intern",
+        "IPR & Research Intern",
+      ],
+    },
+    {
       heading: "Members",
       roles: ["Member"],
     },

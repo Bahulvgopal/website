@@ -34,4 +34,13 @@ export const ROLES = [
   "Member" ,
 
   "Executive curator" ,
+
+  "Quality & Operations Intern",
+  "Technology Intern",
+  "Community Intern",
+  "Branding & Marketing Intern",
+  "Finance Intern",
+  "Creative & Innovation Intern",
+  "Women Entrepreneurship Intern",
+  "IPR & Research Intern",
 ];

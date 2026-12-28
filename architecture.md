@@ -45,14 +45,14 @@ flowchart TB
         SSR["Dynamic SSR & ISR Pages\n(Server Components)"]
         AuthAPI["NextAuth Route\n(/api/auth/[...nextauth])"]
         REST["REST Route Handlers\n(/api/events/*, /api/members/*,\n/api/register, /api/export/[id],\n/api/submit-idea, /api/upload,\n/api/update-slugs)"]
-        Redirects["Shortlink Route Handlers\n(/intern, /launchpad)"]
+        Redirects["Shortlink Route Handlers\n(/intern, /launchpad, /execom2027)"]
     end
 
     subgraph DataLayer["Data & External Services"]
         Mongo[("MongoDB\nvia Mongoose (lib/mongodb.ts)\nEvents, Members, Registrations, StartupIdeas")]
         Cloudinary["Cloudinary\n(Image Storage & Optimization)"]
         Resend["Resend Email API\n(User Confirmation & Admin Alerts)"]
-        GForms["External Google Forms\n(/join, /intern, /launchpad, external events)"]
+        GForms["External Google Forms\n(/join, /intern, /launchpad, /execom2027, external events)"]
     end
 
     Shell --> PublicPages
@@ -222,7 +222,7 @@ erDiagram
 | `/team/[slug]` | `app/team/[slug]/page.tsx` | Dynamic Server Component | Matches `oldSlug` (supporting `?id=` suffix) and redirects to `/team/member/[slug]` |
 | `/intern` | `app/intern/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
 | `/launchpad` | `app/launchpad/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
-  `/intern` | `app/recuitment2027/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
+| `/execom2027` | `app/execom2027/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
 | `/robots.txt` | `app/robots.ts` | Metadata Route | Allows `/` and points to sitemap |
 | `/sitemap.xml` | `app/sitemap.ts` | Metadata Route | Lists `/`, `/events/upcoming`, `/events/previous`, `/team`, `/about` |
 | `404` (Not Found) | `app/not-found.tsx` | Client Component | Custom branded 404 page for unmatched routes and `notFound()` calls |
@@ -457,5 +457,6 @@ flowchart LR
 | 11 | `Community` | `Chief Community Officer`, `Community Officer` |
 | 12 | `Creative And Innovation` | `Chief Creative And Innovation Officer`, `Creative And Innovation Officer` |
 | 13 | `Executive Curators` | `Executive Curator` |
-| 14 | `Members` | `Member` |
+| 14 | `Interns` | `Quality & Operations Intern`, `Technology Intern`, `Community Intern`, `Branding & Marketing Intern`, `Finance Intern`, `Creative & Innovation Intern`, `Women Entrepreneurship Intern`, `IPR & Research Intern` |
+| 15 | `Members` | `Member` |
 
